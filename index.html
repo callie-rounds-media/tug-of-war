@@ -182,6 +182,20 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 .lock{display:flex;align-items:center;gap:10px;opacity:0;transition:opacity .4s}.bar.past .lock{opacity:1}.bar .lock .av{width:26px;height:26px;border-radius:50%;object-fit:cover}.lock b{font-weight:400;font-size:14px}.lock i{font-style:normal;opacity:.8}.duet{display:flex;align-items:center;gap:24px;margin-bottom:34px}.person{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}.ring{width:92px;height:92px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5);flex:none}.ring img{width:100%;height:100%;border-radius:50%;border:3px solid #14101a;object-fit:cover}.nm b{display:block;font-weight:400;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.15}.nm em{display:flex;align-items:center;gap:7px;font-style:normal;font-size:16px;color:rgba(255,255,255,.88);margin-top:4px}.ig{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.9}.ig .dot{fill:#fff;stroke:none}.duet .x{font-size:34px;font-weight:200}.duet .vv{height:clamp(24px,2.5vw,36px);width:auto}@media (max-width:640px){.duet{gap:13px;margin-bottom:16px}.person{gap:11px}.ring{width:60px;height:60px;padding:2px}.ring img{border-width:2px}.nm b{font-size:19px}.nm em{font-size:14px;margin-top:1px}.ig{width:16px;height:16px}.duet .x{font-size:24px}.duet .vv{height:21px}}
 @media (max-width:640px){#hero .bg{overflow:hidden;aspect-ratio:2/3.004}}
 @media (min-width:641px){#hero h1{font-size:clamp(46px,5.4vw,84px)}}
+
+#story{position:relative;z-index:1}
+.st-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:3vh;padding-top:64px;box-sizing:border-box}
+.st-head{padding:0 var(--pad)}.st-head h2{font-size:clamp(30px,3.4vw,54px);margin-top:12px}
+.st-track{display:flex;align-items:flex-end;gap:3.2vw;padding:0 var(--pad);will-change:transform}
+.st-p{flex:0 0 min(50vw,calc((100vh - 360px)*1.5))}
+.st-cap{min-height:104px;margin-bottom:16px}
+.st-cap em{display:block;font-style:normal;font-size:13px;letter-spacing:.16em;color:var(--red);margin-bottom:10px}
+.st-cap b{display:block;font-weight:300;font-size:clamp(22px,1.9vw,32px);letter-spacing:-.025em;line-height:1.12;margin-bottom:8px}
+.st-cap p{font-size:16px;line-height:1.45;color:rgba(255,255,255,.84);max-width:620px}
+.st-p figure{margin:0;aspect-ratio:3/2;border-radius:22px;overflow:hidden;background:#111}
+.st-p img{width:100%;height:100%;object-fit:cover;display:block}
+.st-bar{margin:0 var(--pad);height:2px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}.st-bar i{display:block;height:100%;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+@media (max-width:640px){.st-stage{gap:22px;padding-top:56px}.st-p{flex:0 0 84vw}.st-p figure{aspect-ratio:1/1}.st-cap{min-height:148px;margin-bottom:12px}.st-cap b{font-size:22px}.st-cap p{font-size:14.5px}.st-p figure{border-radius:16px}.st-head h2{font-size:30px}}
 </style>
 </head>
 <body>
@@ -196,9 +210,11 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 </section>
 
 <section class="slide half" id="hook">
-  <div class="frame"><div class="bg zoom"><img src="assets/hook.jpg" alt="Concept render: two teams pulling a rope between platforms in the sky while one person falls through the gap"></div><div class="shade"></div></div>
+  <div class="frame"><div class="bg zoom"><img src="assets/hook.jpg" alt="Concept render: the losing team in freefall beneath the platforms and the Vavada balloon"></div><div class="shade"></div></div>
   <div class="inner"><h2 class="r">The losing team <span class="grad">goes skydiving.</span></h2><p class="lead r d2">Two teams pull on one rope, high above the clouds, with nothing but open air between them.</p></div>
 </section>
+
+<section id="story"><div class="st-stage"><div class="st-head"><div class="eyebrow">How the morning unfolds</div><h2>Six creators, one rope, <span class="grad">and a lot of air.</span></h2></div><div class="st-track"><div class="st-p"><div class="st-cap"><em>01</em><b>Dawn on the launch field</b><p>At first light the black Vavada balloon fills with fire, and the red and black teams walk out to the two platforms waiting on the grass.</p></div><figure><img src="assets/st-dawn.jpg" alt="Concept render: the two teams walking to their Vavada platforms as the balloon inflates at dawn" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>02</em><b>Liftoff</b><p>The balloon lifts the whole set off the field on hair-thin lines, both teams already gripping the rope, the crew cheering below.</p></div><figure><img src="assets/st-liftoff.jpg" alt="Concept render: the balloon lifting the set with both teams off the field" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>03</em><b>Through the clouds</b><p>They rise through the cloud layer into the sunrise, the gap between the platforms opening up beneath their feet.</p></div><figure><img src="assets/st-rise.jpg" alt="Concept render: the red team on their platform rising through the clouds at sunrise" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>04</em><b>The pull</b><p>Three a side, one rope across the gap, and the only way to lose is to go over the edge.</p></div><figure><img src="assets/st-team.jpg" alt="Concept render: the red team pulling the rope across the gap" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>05</em><b>Over the edge</b><p>The black team is dragged off one by one, dropping through the gap between the platforms.</p></div><figure><img src="assets/st-fall.jpg" alt="Concept render: a member of the black team pulled off the platform into the gap" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>06</em><b>Losers fly home</b><p>Vavada canopies open above the clouds, while the winners wave down from the platforms far above.</p></div><figure><img src="assets/st-canopies.jpg" alt="Concept render: the losing team under Vavada parachutes above the clouds" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>07</em><b>Back on the ground</b><p>Both teams back in the field, the balloon landing behind them, already arguing about a rematch.</p></div><figure><img src="assets/st-ground.jpg" alt="Concept render: both teams celebrating together in the field with the Vavada balloon landing behind" loading="lazy"></figure></div></div><div class="st-bar"><i></i></div></div></section>
 
 <section class="slide" id="lead"><div class="inner">
   <div><div class="eyebrow r">Led by</div><h2 class="r d1">Kyle <span class="grad">Zellner.</span></h2>
@@ -207,16 +223,6 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
   <div class="links r d4"><a href="https://www.instagram.com/kyle.zellner/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@kyle.zellner" target="_blank" rel="noopener">TikTok</a></div></div>
   <div class="photos r d2"><div><img src="assets/lead-1.jpg" alt="Kyle Zellner hanging from a helicopter above the coast" style="object-position:50% 35%"></div><div><img src="assets/lead-2.jpg" alt="Kyle Zellner in his parachute above the mountains" style="object-position:50% 30%"></div><div><img src="assets/lead-3.jpg" alt="Kyle Zellner on the edge of a balloon basket above the clouds" style="object-position:60% 65%"></div></div>
 </div></section>
-
-<section class="slide half" id="concept">
-  <div class="bg zoom"><img src="assets/team.jpg" alt="Concept render: three people in Vavada colors pulling a rope across the gap"></div><div class="shade"></div>
-  <div class="inner"><div><div class="eyebrow r">The concept</div><h2 class="r d1">Two platforms, <span class="grad">one rope.</span></h2></div>
-  <div class="r d2"><p class="lead">Two platforms hang beneath a hot air balloon with an open gap between them. Three creators pull on each side, and the losing team is dragged through the middle into freefall. Vavada is on the balloon, the platforms and all six creators.</p></div></div>
-</section>
-
-
-
-
 
 <section class="slide" id="proof"><div class="inner"><div class="eyebrow r">Proof</div><h2 class="r d1">It's been <span class="grad">done for real.</span></h2><p class="lead r d2">These are real projects that were built, flown and filmed with a hot air balloon.</p><div class="reels r d3"><figure><video muted loop playsinline preload="none" poster="assets/ring.jpg"><source src="assets/ring.mp4" type="video/mp4"></video><figcaption>A boxing ring, for Stake</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/pitch.jpg"><source src="assets/pitch.mp4" type="video/mp4"></video><figcaption>A football match, for Stake</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/truck.jpg"><source src="assets/truck.mp4" type="video/mp4"></video><figcaption>A pickup truck, for Ford</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/desk.jpg"><source src="assets/desk.mp4" type="video/mp4"></video><figcaption>An office on top of the balloon, for Aviator</figcaption></figure></div></div></section>
 
@@ -243,7 +249,7 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 
 
 <section class="slide half" id="close">
-  <div class="bg zoom"><img src="assets/close.jpg" alt="Concept render: the losing team in freefall beneath the platforms and the Vavada balloon"></div><div class="shade"></div>
+  <div class="bg zoom"><img src="assets/close.jpg" alt="The frayed end of the rope whipping through the air above the clouds"></div><div class="shade"></div>
   <div class="inner"><div class="eyebrow r">Contact</div><h2 class="r d1">Produced by<br><span class="grad">Callie Rounds.</span></h2>
   <p class="lead r d2">Project Manager</p><a class="mail r d3" href="mailto:callierounds@gmail.com">callierounds@gmail.com</a></div>
 </section>
@@ -281,6 +287,12 @@ function pull(){const vh=innerHeight,w=innerWidth;$$('.rope').forEach((r,i)=>{co
  else{const d=i%2?-1:1,jerk=Math.sin(p*Math.PI*5)*.035;k[0].style.transform='translateX('+d*((p-.5)*.5+jerk)*w+'px)'}})}
 addEventListener('scroll',pull,{passive:true});addEventListener('load',()=>{window.ScrollTrigger&&ScrollTrigger.refresh();pull()});pull();
 </script>
-<script>addEventListener('scroll',()=>{const y=scrollY,v=innerHeight;document.getElementById('bar').classList.toggle('past',y>v*.6)},{passive:true})</script>
+<script>addEventListener('scroll',()=>{const y=scrollY,v=innerHeight;document.getElementById('bar').classList.toggle('past',y>v*.6)},{passive:true})
+;(function(){const sec=$('#story');if(!sec)return;const tr=sec.querySelector('.st-track'),bar=sec.querySelector('.st-bar i'),P=[...sec.querySelectorAll('.st-p')];let x=0,max=0;
+function size(){max=Math.max(0,tr.scrollWidth-innerWidth);sec.style.height=(innerHeight+max*1.15)+'px';window.ScrollTrigger&&ScrollTrigger.refresh()}
+function tick(){const r=sec.getBoundingClientRect(),run=r.height-innerHeight,p=run>0?Math.min(1,Math.max(0,-r.top/run)):0;x+=(p*max-x)*.14;tr.style.transform='translate3d('+(-x)+'px,0,0)';bar.style.transform='scaleX('+p+')';
+ const c=innerWidth/2;P.forEach(e=>{const b=e.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-c)/innerWidth;e.style.filter="brightness("+(d<.36?1:Math.max(.35,1-(d-.36)*2)).toFixed(3)+")"});requestAnimationFrame(tick)}
+addEventListener('resize',size);addEventListener('load',size);size();tick()})();
+</script>
 </body>
 </html>
