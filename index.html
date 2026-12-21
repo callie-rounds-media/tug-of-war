@@ -179,6 +179,7 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 #hero .bg img{object-position:100% 0}
 @media (max-width:640px){#hero .bg{top:58px}#hero .shade{top:58px}}
 @media (max-width:640px){.rope div{top:-6px;height:12px;background-size:18px 12px}.rope div:after{height:40px;width:13px}}#hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
+@media (max-width:640px){#hero .bg{overflow:hidden;aspect-ratio:2/3.004}}
 </style>
 </head>
 <body>
@@ -237,6 +238,8 @@ body{--rope:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
   <p class="lead r d2">The full project, from the build to the final film.</p>
 </div></section>
 
+
+
 <section class="slide half" id="close">
   <div class="bg zoom"><img src="assets/close.jpg" alt="Concept render: the losing team in freefall beneath the platforms and the Vavada balloon"></div><div class="shade"></div>
   <div class="inner"><div class="eyebrow r">Contact</div><h2 class="r d1">Produced by<br><span class="grad">Callie Rounds.</span></h2>
@@ -258,7 +261,7 @@ $$('.split').forEach(el=>el.innerHTML=el.textContent.split(' ').map(w=>'<span cl
 if(window.gsap&&!reduced){gsap.registerPlugin(ScrollTrigger);
  gsap.fromTo('#hero .wx',{y:60,opacity:0},{y:0,opacity:1,stagger:.14,duration:1.1,ease:'power3.out',delay:.1});
  gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=90%',scrub:1,pin:true,anticipatePin:1}})
-  .to('#hero .bg img',{scale:1.28,transformOrigin:'72% 60%',ease:'none'},0)
+  .to('#hero .bg img',{scale:1.14,transformOrigin:innerWidth<=640?'50% 100%':'74% 90%',ease:'none'},0)
   .fromTo('#hero .ch',{y:0,rotate:0,opacity:1},{immediateRender:false,y:()=>innerHeight*.9,rotate:()=>gsap.utils.random(-70,70),opacity:0,stagger:{each:.02,from:'start'},ease:'power2.in'},.05)
   .to('#hero .duet,#hero .scrollcue',{opacity:0,duration:.2},0);
  $$('.duo img').forEach(i=>gsap.fromTo(i,{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:i.parentNode,start:'top bottom',end:'bottom top',scrub:1}}));
